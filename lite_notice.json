@@ -1,0 +1,10 @@
+{
+    "active": true,
+    "noticeId": "pro_early_bird_jan2027_teaser",
+    "badge": "SNEAK PEEK",
+    "message": "Something special is coming to Dialogue Graph Toolkit Pro in late January — an Early Bird surprise awaits. Explore Quest Logic (SetVar & Condition), TMP Typewriter, 6 UI Themes & 8 Box Shapes, Thought/Shout Balloons, Live Terminal HUD, Voice Dubbing, CSV Localization, Multi-Node Copy/Paste & C# API — 100% Lite JSON compatible.",
+    "buttonText": "Take a Peek",
+    "buttonUrl": "https://assetstore.unity.com/packages/slug/426000",
+    "onlyWhenProMissing": true,
+    "accentHex": "#F59E0B"
+}
